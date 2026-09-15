@@ -9,6 +9,7 @@
 ## 🛠 Analytics & Tools
 - [TwitterScore](https://twitterscore.io) — Анализ репутации аккаунтов.
 - [Dune Analytics](https://dune.com) — Глубокая блокчейн-аналитика.
+- [HostDeFi](https://hostdefi.com) — free token-safety scanner grading tokens A+–F from on-chain checks (mint/freeze authority, liquidity, holder concentration) across Solana + 7 EVM chains. Keyless REST API, hosted MCP, x402 endpoints.
 
 ## 🎮 Web3 Gaming
 - Сектор GameFi и NFT интеграции в MMORPG.
